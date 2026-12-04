@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/dashboardFragment" android:icon="@drawable/ic_home" android:title="Home" />
+    <item android:id="@+id/assignmentsFragment" android:icon="@drawable/ic_assignment" android:title="Tasks" />
+    <item android:id="@+id/plannerFragment" android:icon="@drawable/ic_calendar" android:title="Planner" />
+    <item android:id="@+id/analyticsFragment" android:icon="@drawable/ic_chart" android:title="Stats" />
+    <item android:id="@+id/profileFragment" android:icon="@drawable/ic_person" android:title="Profile" />
+</menu>

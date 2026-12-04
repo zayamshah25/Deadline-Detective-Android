@@ -1,0 +1,10 @@
+<resources>
+    <declare-styleable name="StatCardView">
+        <attr name="statLabel" format="string" />
+        <attr name="statValue" format="string" />
+    </declare-styleable>
+    <declare-styleable name="EmptyStateView">
+        <attr name="emptyTitle" format="string" />
+        <attr name="emptyMessage" format="string" />
+    </declare-styleable>
+</resources>

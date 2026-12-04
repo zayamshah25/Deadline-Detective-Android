@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Style guide colours from Assignment 1 (purple primary, cyan accent, navy background) -->
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dd_purple">#8B5CF6</color>
+    <color name="dd_cyan">#22D3EE</color>
+    <color name="dd_navy">#090D1F</color>
+    <color name="dd_surface">#141A33</color>
+    <color name="dd_surface_variant">#1E2650</color>
+    <color name="dd_outline">#3A4377</color>
+    <color name="dd_text">#F1F3FF</color>
+    <color name="dd_text_muted">#A5ADCF</color>
+    <color name="dd_red">#F87171</color>
+    <color name="dd_amber">#FBBF24</color>
+    <color name="dd_green">#34D399</color>
+</resources>

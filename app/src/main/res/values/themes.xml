@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.DD" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/dd_purple</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/dd_cyan</item>
+        <item name="colorOnSecondary">@color/dd_navy</item>
+        <item name="colorSecondaryContainer">@color/dd_surface_variant</item>
+        <item name="colorOnSecondaryContainer">@color/dd_text</item>
+        <item name="colorSurface">@color/dd_surface</item>
+        <item name="colorOnSurface">@color/dd_text</item>
+        <item name="colorSurfaceVariant">@color/dd_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/dd_text_muted</item>
+        <item name="colorOutline">@color/dd_outline</item>
+        <item name="colorError">@color/dd_red</item>
+        <item name="android:colorBackground">@color/dd_navy</item>
+        <item name="android:statusBarColor">@color/dd_navy</item>
+        <item name="android:textColorPrimary">@color/dd_text</item>
+        <item name="android:textColorSecondary">@color/dd_text_muted</item>
+        <!-- Default component styles used by every screen -->
+        <item name="materialButtonStyle">@style/Widget.DD.Button.Primary</item>
+        <item name="materialCardViewStyle">@style/Widget.DD.Card</item>
+        <item name="textInputStyle">@style/Widget.DD.Input</item>
+    </style>
+
+    <!-- Typography. Outfit is the Assignment 1 heading font: add it through
+         Resource Manager > Font > Outfit and replace sans-serif-medium below. -->
+    <style name="TextAppearance.DD.Heading" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">@dimen/text_heading</item>
+        <item name="android:textColor">@color/dd_text</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="TextAppearance.DD.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textColor">@color/dd_text</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="TextAppearance.DD.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/dd_text</item>
+    </style>
+    <style name="TextAppearance.DD.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">@color/dd_text_muted</item>
+    </style>
+
+    <!-- Buttons (min height 48dp touch target) -->
+    <style name="Widget.DD.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/touch_min</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="backgroundTint">@color/dd_purple</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+    <style name="Widget.DD.Button.Outline" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/touch_min</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="strokeColor">@color/dd_purple</item>
+        <item name="android:textColor">@color/dd_text</item>
+    </style>
+    <style name="Widget.DD.Button.Danger" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/touch_min</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="strokeColor">@color/dd_red</item>
+        <item name="android:textColor">@color/dd_red</item>
+    </style>
+
+    <!-- Cards -->
+    <style name="Widget.DD.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/dd_surface</item>
+        <item name="cardCornerRadius">@dimen/card_radius</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+
+    <!-- Input fields -->
+    <style name="Widget.DD.Input" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/dd_purple</item>
+        <item name="hintTextColor">@color/dd_purple</item>
+    </style>
+    <style name="Widget.DD.Input.Dropdown" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxStrokeColor">@color/dd_purple</item>
+        <item name="hintTextColor">@color/dd_purple</item>
+    </style>
+</resources>
